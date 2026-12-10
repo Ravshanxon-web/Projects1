@@ -1,15 +1,109 @@
-.about-section { border-top: 1px solid #202020; padding: 66px 0 0; }
-.about-main { display: grid; grid-template-columns: 242px 1fr; gap: 54px; align-items: center; padding-bottom: 28px; }
-.portrait-card { height: 268px; border: 1px solid #292929; border-radius: 6px; background: #141414; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
-.portrait-label { color: #777; font-size: 7px; }
-.portrait-card > strong { align-self: center; color: #303030; font-size: 68px; letter-spacing: -.07em; }
-.portrait-card h3 { font-size: 12px; font-weight: 500; }
-.portrait-card p { color: #777; font-size: 8px; margin-top: 6px; }
-.about-copy h2 { font-size: 31px; font-weight: 500; letter-spacing: -.04em; margin: 13px 0 18px; }
-.about-copy > p:not(.eyebrow) { max-width: 680px; color: #929292; font-size: 11px; line-height: 1.75; }
-.about-points { display: flex; gap: 22px; margin-top: 19px; color: #bdbdbd; font-size: 8px; }
-.stats-row { display: grid; grid-template-columns: repeat(3, 1fr); padding: 27px 8px 48px; border-bottom: 1px solid #242424; }
-.stats-row div { display: flex; align-items: center; gap: 14px; }
-.stats-row strong { font-size: 38px; font-weight: 500; letter-spacing: -.06em; }
-.stats-row span { color: #858585; font-size: 8px; }
-@media(max-width:650px) { .about-main { grid-template-columns: 1fr; gap: 30px; } .portrait-card { max-width: 280px; } .stats-row { gap: 20px; } .stats-row div { flex-direction: column; align-items: flex-start; gap: 2px; } .stats-row strong { font-size: 30px; } .about-points { flex-wrap: wrap; } }
+
+.about-section {
+  border-top: 1px solid #202020;
+  padding: 66px 0 0;
+}
+
+.about-main {
+  display: grid;
+  grid-template-columns: 242px 1fr;
+  gap: 54px;
+  align-items: center;
+  padding-bottom: 28px;
+}
+
+.portrait-card {
+  height: 268px;
+  padding: 20px;
+  border: 1px solid #292929;
+  border-radius: 6px;
+  background: #141414;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.portrait-card p {
+  color: #777;
+  font-size: 8px;
+}
+
+.portrait-card h1 {
+  text-align: center;
+  color: #303030;
+  font-size: 68px;
+}
+
+.portrait-card h3 {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.about-copy h2 {
+  font-size: 31px;
+  margin: 13px 0 18px;
+}
+
+.about-copy > p {
+  color: #929292;
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.about-points {
+  display: flex;
+  gap: 22px;
+  margin-top: 19px;
+  color: #bdbdbd;
+  font-size: 8px;
+}
+
+.stats-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  padding: 27px 8px 48px;
+  border-bottom: 1px solid #242424;
+}
+
+.stats-row div {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stats-row h2 {
+  font-size: 38px;
+}
+
+.stats-row p {
+  color: #858585;
+  font-size: 8px;
+}
+
+@media (max-width: 650px) {
+  .about-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .portrait-card {
+    max-width: 280px;
+  }
+
+  .stats-row {
+    gap: 20px;
+  }
+
+  .stats-row div {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .stats-row h2 {
+    font-size: 30px;
+  }
+
+  .about-points {
+    flex-wrap: wrap;
+  }
+}
