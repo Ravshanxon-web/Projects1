@@ -1,18 +1,19 @@
 
 .hero {
-  min-height: 444px;
+  min-height: 600px;
   border-bottom: 1px solid #252525;
 }
 
 .hero-container {
   width: 90%;
+  max-width: 1240px;
+  min-height: 600px;
   margin: auto;
-  min-height: 444px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   position: relative;
-  padding: 40px 0 70px;
+  padding: 50px 0 85px;
 }
 
 .hero-text {
@@ -21,21 +22,21 @@
 
 .availability {
   color: #aaa;
-  font-size: 8px;
+  font-size: 9px;
   margin-bottom: 23px;
 }
 
 .availability span {
   display: inline-block;
-  width: 6px;
-  height: 6px;
+  width: 7px;
+  height: 7px;
   background: #9ecb87;
   border-radius: 50%;
   margin-right: 7px;
 }
 
 .hero h1 {
-  font-size: 48px;
+  font-size: clamp(38px, 4.5vw, 58px);
   line-height: 1.1;
   font-weight: 600;
 }
@@ -46,37 +47,39 @@
 
 .description {
   color: #888;
-  font-size: 11px;
-  line-height: 1.6;
-  margin-top: 19px;
+  font-size: 12px;
+  line-height: 1.7;
+  max-width: 480px;
+  margin-top: 20px;
 }
 
 .hero-buttons {
   display: flex;
-  gap: 10px;
-  margin-top: 18px;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 12px 17px;
+  border-radius: 4px;
+  font-size: 11px;
 }
 
 .primary-button {
   background: #ff6336;
   color: #101010;
-  padding: 12px 16px;
-  border-radius: 4px;
-  font-size: 10px;
 }
 
 .secondary-button {
   border: 1px solid #303030;
   color: white;
-  padding: 12px 16px;
-  border-radius: 4px;
-  font-size: 10px;
 }
 
 .social-links {
   display: flex;
   gap: 18px;
-  margin-top: 18px;
+  margin-top: 25px;
 }
 
 .social-links a {
@@ -86,15 +89,19 @@
 
 .hero-image {
   width: 42%;
+  display: flex;
+  justify-content: center;
 }
 
 .hero-image img {
   width: 100%;
+  max-width: 470px;
+  height: auto;
 }
 
 .hero-bottom {
   position: absolute;
-  bottom: 20px;
+  bottom: 22px;
   left: 0;
   width: 100%;
   display: flex;
@@ -107,6 +114,7 @@
   .hero-container {
     flex-direction: column;
     align-items: flex-start;
+    padding: 50px 0 85px;
   }
 
   .hero-text {
@@ -119,10 +127,11 @@
 
   .hero-image {
     width: 75%;
-    margin: 25px auto;
+    margin: 30px auto;
   }
 
   .hero-bottom {
     font-size: 6px;
+    gap: 10px;
   }
 }
