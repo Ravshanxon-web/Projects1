@@ -1,27 +1,67 @@
+
 import "./Technologies.css";
 
-const groups = [
-  { title: "Frontend", count: "08", items: [["JS","JavaScript"],["TS","TypeScript"],["⚛","React"],["5","HTML5"],["3","CSS3"],["Sass","Sass"],["◉","Redux Toolkit"],["✿","React Query"]] },
-  { title: "Backend", count: "05", items: [["⬡","Node.js"],["ex","Express.js"],["{}","REST API"],["jwt","JWT Authentication"],["◉","Swagger"]] },
-  { title: "Database", count: "03", items: [["●","MongoDB"],["▤","PostgreSQL"],["♨","Firebase"]] },
-  { title: "Tools", count: "05", items: [["◇","Git"],["♧","GitHub"],["⌁","VS Code"],["◉","Postman"],["⠿","Figma"]] },
-];
-
-export default function Technologies() {
+function Technologies() {
   return (
     <section className="section skills-section" id="skills">
       <div className="container">
         <p className="eyebrow">02 / MY TOOLKIT</p>
-        <h2 className="section-title">Technologies I Work With</h2>
+
+        <h2 className="section-title">
+          Technologies I Work With
+        </h2>
+
         <div className="tech-grid">
-          {groups.map(group => (
-            <article className="tech-card" key={group.title}>
-              <div className="tech-heading"><h3>{group.title}</h3><span>{group.count}</span></div>
-              <div className="tech-tags">{group.items.map(([icon, name]) => <span className="tech-tag" key={name}><b>{icon}</b>{name}</span>)}</div>
-            </article>
-          ))}
+
+          <div className="tech-card">
+            <h3>Frontend <span>08</span></h3>
+            <div className="tech-tags">
+              <span>JS - JavaScript</span>
+              <span>TS - TypeScript</span>
+              <span>⚛ React</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Sass</span>
+              <span>Redux Toolkit</span>
+              <span>React Query</span>
+            </div>
+          </div>
+
+          <div className="tech-card">
+            <h3>Backend <span>05</span></h3>
+            <div className="tech-tags">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>REST API</span>
+              <span>JWT Authentication</span>
+              <span>Swagger</span>
+            </div>
+          </div>
+
+          <div className="tech-card">
+            <h3>Database <span>03</span></h3>
+            <div className="tech-tags">
+              <span>MongoDB</span>
+              <span>PostgreSQL</span>
+              <span>Firebase</span>
+            </div>
+          </div>
+
+          <div className="tech-card">
+            <h3>Tools <span>05</span></h3>
+            <div className="tech-tags">
+              <span>Git</span>
+              <span>GitHub</span>
+              <span>VS Code</span>
+              <span>Postman</span>
+              <span>Figma</span>
+            </div>
+          </div>
+
         </div>
       </div>
     </section>
   );
 }
+
+export default Technologies;
