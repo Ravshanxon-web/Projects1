@@ -1,0 +1,14 @@
+.beyond-section { padding: 54px 0 58px; background:#0d0d0d; }
+.beyond-grid { display:grid; grid-template-columns:1fr 1fr; gap:70px; }
+.beyond-copy h2 { font-size:27px; font-weight:500; margin-top:12px; letter-spacing:-.04em; }
+.beyond-copy h3 { font-size:18px; line-height:1.25; font-weight:500; margin-top:17px; }
+.beyond-copy > p:not(.eyebrow) { max-width:330px; color:#858585; font-size:9px; line-height:1.7; margin-top:17px; }
+.mentored { display:flex; align-items:center; gap:15px; margin-top:23px; }
+.mentored strong { color:var(--orange); font-size:34px; font-weight:500; }
+.mentored span { color:#888; font-size:8px; line-height:1.5; }
+.beyond-list { border-top:1px solid #272727; }
+.beyond-row { display:grid; grid-template-columns:20px 1fr; gap:0; padding:15px 0; border-bottom:1px solid #272727; }
+.beyond-row > span { color:var(--orange); font-size:8px; }
+.beyond-row h3 { font-size:12px; font-weight:500; }
+.beyond-row p { color:#888; font-size:8px; margin-top:7px; }
+@media(max-width:650px) { .beyond-grid { grid-template-columns:1fr; gap:35px; } }

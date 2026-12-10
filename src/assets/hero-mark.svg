@@ -1,0 +1,26 @@
+<svg width="520" height="460" viewBox="0 0 520 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="top" x1="115" y1="115" x2="320" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#555"/><stop offset="1" stop-color="#17191B"/></linearGradient>
+ <linearGradient id="side" x1="150" y1="245" x2="380" y2="390" gradientUnits="userSpaceOnUse"><stop stop-color="#454545"/><stop offset="1" stop-color="#090A0B"/></linearGradient>
+ <linearGradient id="orange" x1="180" y1="180" x2="360" y2="340" gradientUnits="userSpaceOnUse"><stop stop-color="#FF9A69"/><stop offset=".48" stop-color="#FF6336"/><stop offset="1" stop-color="#D93C18"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#343434" stroke-width=".7" opacity=".45"/></pattern>
+</defs>
+<rect x="45" y="35" width="430" height="380" fill="url(#grid)" opacity=".6"/>
+<g opacity=".42" stroke="#383838" stroke-width="1.2"><path d="M70 190C115 95 405 70 455 170"/><path d="M55 295C130 405 405 385 465 265"/><path d="M105 90C40 190 80 350 210 390"/><path d="M405 80C490 180 455 315 330 390"/></g>
+<g fill="#FF6336"><circle cx="82" cy="145" r="2.2"/><circle cx="420" cy="105" r="2"/><circle cx="450" cy="330" r="2.2"/><circle cx="65" cy="330" r="1.8"/></g>
+<path d="M130 230L270 90L390 205L250 350L130 230Z" fill="url(#top)" stroke="#555" stroke-width="1.2"/>
+<path d="M130 230L250 350L250 380L130 260V230Z" fill="#292B2C"/>
+<path d="M250 350L390 205L390 235L250 380V350Z" fill="#111314"/>
+<path d="M130 230L270 90L310 125L170 265L130 230Z" fill="url(#top)"/>
+<path d="M270 90L310 125L310 155L270 120V90Z" fill="#777"/>
+<path d="M310 125L390 205L350 240L270 160L310 125Z" fill="#242628"/>
+<path d="M170 265L310 125L310 155L200 265L330 365L290 365L170 265Z" fill="url(#orange)"/>
+<path d="M200 265L240 230L330 300L290 335L200 265Z" fill="#151718"/>
+<path d="M240 230L270 200L360 270L330 300L240 230Z" fill="url(#orange)"/>
+<path d="M330 300L360 270V300L330 330V300Z" fill="#D94720"/>
+<path d="M290 335L330 300L330 330L330 365L290 365V335Z" fill="#101112"/>
+<path d="M130 230L170 265L170 295L130 260V230Z" fill="#444"/>
+<path d="M170 265L200 265L330 365L290 365L170 265Z" fill="url(#orange)"/>
+<path d="M130 230L270 90" stroke="#777" stroke-opacity=".25"/>
+<g opacity=".16" stroke="#DDD"><path d="M150 218L280 105"/><path d="M160 228L290 115"/><path d="M170 238L300 125"/></g>
+</svg>

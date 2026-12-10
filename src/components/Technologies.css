@@ -1,0 +1,10 @@
+.skills-section { padding-top: 48px; padding-bottom: 66px; }
+.tech-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 14px; margin-top: 27px; }
+.tech-card { min-height: 118px; padding: 20px; border: 1px solid #252525; border-radius: 6px; background: #121212; }
+.tech-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.tech-heading h3 { font-size: 16px; font-weight: 500; }
+.tech-heading span { color: #777; font-size: 8px; }
+.tech-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.tech-tag { display: inline-flex; align-items: center; gap: 8px; padding: 8px 10px; background: #1a1a1a; border-radius: 3px; color: #c6c6c6; font-size: 8px; white-space: nowrap; }
+.tech-tag b { color: #d4b54b; font-size: 9px; }
+@media(max-width:650px) { .tech-grid { grid-template-columns: 1fr; } }
